@@ -26,6 +26,7 @@ Each tool is its own mini-launch. The collection compounds into a portfolio.
 | 008 | [env-check](tools/008-env-check/) | Finds the environment variables a codebase references and reports which are set, unset, or have defaults |
 | 009 | [context-merge](tools/009-context-merge/) | Merges multiple markdown context notes into one deduplicated note, keeping conflicting versions side by side |
 | 010 | [context-split](tools/010-context-split/) | Splits one long markdown note into numbered chunks, each under a token budget, at heading and paragraph boundaries |
+| 011 | [handoff-diff](tools/011-handoff-diff/) | Diffs two markdown context notes by section: added, removed, and changed sections with line counts and samples |
 
 ## Running a tool
 
