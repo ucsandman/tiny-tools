@@ -27,6 +27,8 @@ Each tool is its own mini-launch. The collection compounds into a portfolio.
 | 009 | [context-merge](tools/009-context-merge/) | Merges multiple markdown context notes into one deduplicated note, keeping conflicting versions side by side |
 | 010 | [context-split](tools/010-context-split/) | Splits one long markdown note into numbered chunks, each under a token budget, at heading and paragraph boundaries |
 | 011 | [handoff-diff](tools/011-handoff-diff/) | Diffs two markdown context notes by section: added, removed, and changed sections with line counts and samples |
+| 012 | [handoff-check](tools/012-handoff-check/) | Checks whether a handoff note is still true: mentioned files exist, are clean, and unchanged since the note's date, and mentioned commits exist |
+| 013 | [handoff-index](tools/013-handoff-index/) | Builds a one-page index of a folder of handoff notes: title, date, size, and section headings per note, newest first |
 
 ## Running a tool
 
